@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join AURUM — Create Account</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page signup-page">
+
+  <a href="index.html" class="auth-back">← Return to AURUM</a>
+
+  <div class="auth-container">
+
+    <!-- Left decorative panel -->
+    <div class="auth-panel">
+      <div class="auth-panel-content">
+        <div class="auth-logo">AURUM</div>
+        <h2 class="auth-panel-title">Join the <em>Inner Circle</em></h2>
+        <p>Become a member and unlock access to limited editions, private sales, and personalised fragrance consultations.</p>
+        <ul class="auth-perks">
+          <li>✦ Early access to new collections</li>
+          <li>✦ Complimentary sample sets</li>
+          <li>✦ Invitations to exclusive events</li>
+          <li>✦ Personal fragrance advisor</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right form panel -->
+    <div class="auth-form-panel">
+      <div class="auth-form-inner">
+        <h1 class="auth-form-title">Create Account</h1>
+        <p class="auth-form-sub">Already a member? <a href="login.html">Sign in</a></p>
+
+        <form id="signupForm" novalidate>
+
+          <div class="auth-row">
+            <div class="auth-form-group">
+              <input type="text" id="signupFirst" placeholder="First name" />
+              <label for="signupFirst">First name</label>
+              <span class="field-error" id="signupFirstErr"></span>
+            </div>
+            <div class="auth-form-group">
+              <input type="text" id="signupLast" placeholder="Last name" />
+              <label for="signupLast">Last name</label>
+              <span class="field-error" id="signupLastErr"></span>
+            </div>
+          </div>
+
+          <div class="auth-form-group">
+            <input type="email" id="signupEmail" placeholder="Email address" />
+            <label for="signupEmail">Email address</label>
+            <span class="field-error" id="signupEmailErr"></span>
+          </div>
+
+          <div class="auth-form-group">
+            <input type="password" id="signupPassword" placeholder="Create password" />
+            <label for="signupPassword">Create password</label>
+            <button type="button" class="toggle-pw" data-target="signupPassword">Show</button>
+            <span class="field-error" id="signupPassErr"></span>
+            <!-- Password strength bar -->
+            <div class="pw-strength-bar">
+              <div class="pw-strength-fill" id="pwStrengthFill"></div>
+            </div>
+            <span class="pw-strength-label" id="pwStrengthLabel"></span>
+          </div>
+
+          <div class="auth-form-group">
+            <input type="password" id="signupConfirm" placeholder="Confirm password" />
+            <label for="signupConfirm">Confirm password</label>
+            <button type="button" class="toggle-pw" data-target="signupConfirm">Show</button>
+            <span class="field-error" id="signupConfirmErr"></span>
+          </div>
+
+          <div class="auth-check-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="signupTerms" />
+              I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+            </label>
+            <span class="field-error" id="signupTermsErr"></span>
+          </div>
+
+          <div class="auth-check-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="signupNewsletter" />
+              Send me exclusive offers and collection updates
+            </label>
+          </div>
+
+          <button type="submit" class="btn-auth">Create My Account</button>
+
+          <div class="auth-msg" id="signupMsg"></div>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

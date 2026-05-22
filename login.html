@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — AURUM</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+
+  <!-- Back link -->
+  <a href="index.html" class="auth-back">← Return to AURUM</a>
+
+  <div class="auth-container">
+
+    <!-- Left decorative panel -->
+    <div class="auth-panel">
+      <div class="auth-panel-content">
+        <div class="auth-logo">AURUM</div>
+        <h2 class="auth-panel-title">Welcome <em>Back</em></h2>
+        <p>The finest fragrances await your return. Sign in to access your private collection and exclusive offers.</p>
+        <div class="auth-panel-decoration">
+          <!-- Decorative bottle -->
+          <svg viewBox="0 0 160 260" xmlns="http://www.w3.org/2000/svg" class="auth-bottle">
+            <defs>
+              <linearGradient id="authGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#c9a84c"/>
+                <stop offset="100%" style="stop-color:#8a6820"/>
+              </linearGradient>
+              <linearGradient id="authGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#0d0d30;stop-opacity:0.95"/>
+                <stop offset="50%" style="stop-color:#1a1a50;stop-opacity:0.75"/>
+                <stop offset="100%" style="stop-color:#080820;stop-opacity:0.98"/>
+              </linearGradient>
+            </defs>
+            <rect x="62" y="10" width="36" height="25" rx="6" fill="url(#authGold)"/>
+            <rect x="52" y="35" width="56" height="20" rx="5" fill="url(#authGold)"/>
+            <rect x="25" y="55" width="110" height="195" rx="20" fill="url(#authGlass)" stroke="url(#authGold)" stroke-width="1.5"/>
+            <rect x="35" y="100" width="90" height="110" rx="5" fill="none" stroke="url(#authGold)" stroke-width="0.8" opacity="0.7"/>
+            <text x="80" y="152" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="11" font-style="italic">AURUM</text>
+            <text x="80" y="170" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="6.5" letter-spacing="4">PARFUM</text>
+            <rect x="29" y="65" width="8" height="178" rx="4" fill="white" opacity="0.04"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right form panel -->
+    <div class="auth-form-panel">
+      <div class="auth-form-inner">
+        <h1 class="auth-form-title">Sign In</h1>
+        <p class="auth-form-sub">Don't have an account? <a href="signup.html">Create one</a></p>
+
+        <form id="loginForm" novalidate>
+
+          <div class="auth-form-group">
+            <input type="email" id="loginEmail" placeholder="Email address" autocomplete="email" />
+            <label for="loginEmail">Email address</label>
+            <span class="field-error" id="loginEmailErr"></span>
+          </div>
+
+          <div class="auth-form-group">
+            <input type="password" id="loginPassword" placeholder="Password" autocomplete="current-password" />
+            <label for="loginPassword">Password</label>
+            <button type="button" class="toggle-pw" data-target="loginPassword">Show</button>
+            <span class="field-error" id="loginPassErr"></span>
+          </div>
+
+          <div class="auth-extras">
+            <label class="checkbox-label">
+              <input type="checkbox" id="rememberMe" /> Remember me
+            </label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-auth">Sign In</button>
+
+          <div class="auth-msg" id="loginMsg"></div>
+
+        </form>
+
+        <div class="auth-divider"><span>or</span></div>
+
+        <div class="auth-socials">
+          <button class="btn-social">G · Continue with Google</button>
+          <button class="btn-social">f · Continue with Facebook</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

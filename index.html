@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURUM — Luxury Perfumery</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-wordmark">AURUM</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+
+  <nav id="navbar">
+    <div class="nav-logo">AURUM</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">Maison</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#testimonials">Voices</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-auth">
+      <a href="login.html" class="btn-ghost">Sign In</a>
+      <a href="signup.html" style="border-radius: 12px;" class="btn-gold">Join</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">Maison</a></li>
+      <li><a href="#products" class="mob-link">Collection</a></li>
+      <li><a href="#testimonials" class="mob-link">Voices</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="login.html" class="mob-link">Sign In</a></li>
+      <li><a href="signup.html" class="mob-link">Join</a></li>
+    </ul>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <!-- Layered atmospheric background -->
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow fade-up">Haute Parfumerie · Est. 1923</p>
+      <h1 class="hero-title fade-up delay-1">
+        <span>The Art of</span>
+        <em>Invisible Beauty</em>
+      </h1>
+      <p class="hero-subtitle fade-up delay-2">Crafted from rare essences, distilled into emotion.</p>
+      <div class="hero-cta fade-up delay-3">
+        <a style="border-radius: 12px;" href="#products" class="btn-primary">Explore Collection</a>
+        <a href="#about" style="border-radius: 12px;" class="btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE STRIP ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Luxury</span><span>·</span><span>Rare Ingredients</span><span>·</span>
+      <span>Timeless Elegance</span><span>·</span><span>Artisan Crafted</span><span>·</span>
+      <span>Luxury</span><span>·</span><span>Rare Ingredients</span><span>·</span>
+      <span>Timeless Elegance</span><span>·</span><span>Artisan Crafted</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <!-- Decorative perfume bottle SVG -->
+              <svg viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" class="bottle-svg">
+                <defs>
+                  <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#c9a84c"/>
+                    <stop offset="50%" style="stop-color:#f0d080"/>
+                    <stop offset="100%" style="stop-color:#9a7a30"/>
+                  </linearGradient>
+                  <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:0.9"/>
+                    <stop offset="40%" style="stop-color:#2d2d4e;stop-opacity:0.7"/>
+                    <stop offset="100%" style="stop-color:#0d0d1a;stop-opacity:0.95"/>
+                  </linearGradient>
+                </defs>
+                <!-- Bottle neck -->
+                <rect x="85" y="40" width="30" height="15" rx="4" fill="url(#goldGrad)"/>
+                <!-- Cap -->
+                <rect x="78" y="20" width="44" height="22" rx="6" fill="url(#goldGrad)"/>
+                <!-- Bottle body -->
+                <rect x="50" y="55" width="100" height="200" rx="18" fill="url(#glassGrad)" stroke="url(#goldGrad)" stroke-width="1.5"/>
+                <!-- Liquid inside -->
+                <rect x="55" y="100" width="90" height="150" rx="12" fill="#c9a84c" opacity="0.15"/>
+                <!-- Label -->
+                <rect x="65" y="130" width="70" height="80" rx="4" fill="none" stroke="url(#goldGrad)" stroke-width="0.8"/>
+                <text x="100" y="162" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="10" font-style="italic">AURUM</text>
+                <text x="100" y="178" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="6" letter-spacing="3">PARFUM</text>
+                <!-- Shine -->
+                <rect x="58" y="65" width="8" height="180" rx="4" fill="white" opacity="0.04"/>
+              </svg>
+            </div>
+            <div class="about-badge">Since 1923</div>
+          </div>
+        </div>
+        <div class="about-text reveal delay-1">
+          <p class="section-eyebrow">Our Maison</p>
+          <h2 class="section-title">A Century of <em>Olfactory Mastery</em></h2>
+          <p class="about-body">Founded in the hills of Grasse, AURUM was born from a single obsession — the pursuit of the perfect scent. For over a century, our master perfumers have sourced only the rarest ingredients from across the globe.</p>
+          <p class="about-body">Each bottle is an act of devotion. Each fragrance, a private world.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-target="100">0</span><span class="stat-plus">+</span>
+              <p>Years of Heritage</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="47">0</span>
+              <p>Rare Ingredients</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="12">0</span>
+              <p>Global Awards</p>
+            </div>
+          </div>
+          <a href="#products" style="border-radius: 12px;" class="btn-primary">View Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUCTS SECTION ========== -->
+  <section id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">La Collection</p>
+        <h2 class="section-title">Our <em>Signature Fragrances</em></h2>
+        <p class="section-subtitle">Each creation is a dialogue between memory and desire.</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Card 1 -->
+        <article class="product-card reveal">
+          <div class="product-img">
+            <div class="product-bottle amber">
+              <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="b1" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#8B4513;stop-opacity:0.9"/>
+                    <stop offset="50%" style="stop-color:#D2691E;stop-opacity:0.7"/>
+                    <stop offset="100%" style="stop-color:#5C2A00;stop-opacity:0.95"/>
+                  </linearGradient>
+                </defs>
+                <rect x="45" y="5" width="30" height="20" rx="5" fill="#c9a84c"/>
+                <rect x="35" y="25" width="50" height="15" rx="4" fill="#c9a84c"/>
+                <rect x="20" y="40" width="80" height="155" rx="15" fill="url(#b1)" stroke="#c9a84c" stroke-width="1"/>
+                <rect x="28" y="75" width="64" height="80" rx="4" fill="none" stroke="#c9a84c" stroke-width="0.6" opacity="0.8"/>
+                <text x="60" y="113" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="8" font-style="italic">Oud Royale</text>
+                <rect x="24" y="48" width="6" height="140" rx="3" fill="white" opacity="0.04"/>
+              </svg>
+            </div>
+            <div class="product-hover-overlay">
+              <button class="btn-quick">Quick View</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Signature</span>
+            <h3>Oud Royale</h3>
+            <p class="product-notes">Oud · Sandalwood · Amber · Rose</p>
+            <div class="product-footer">
+              <span class="product-price">$385</span>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card reveal delay-1">
+          <div class="product-img featured-card">
+            <div class="product-badge-top">Bestseller</div>
+            <div class="product-bottle midnight">
+              <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="b2" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#0a0a2e;stop-opacity:0.95"/>
+                    <stop offset="50%" style="stop-color:#1a1a4e;stop-opacity:0.8"/>
+                    <stop offset="100%" style="stop-color:#050515;stop-opacity:0.98"/>
+                  </linearGradient>
+                </defs>
+                <rect x="45" y="5" width="30" height="20" rx="5" fill="#c9a84c"/>
+                <rect x="30" y="25" width="60" height="15" rx="4" fill="#c9a84c"/>
+                <rect x="15" y="40" width="90" height="155" rx="15" fill="url(#b2)" stroke="#c9a84c" stroke-width="1.2"/>
+                <rect x="25" y="72" width="70" height="85" rx="4" fill="none" stroke="#c9a84c" stroke-width="0.7" opacity="0.9"/>
+                <text x="60" y="110" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="7.5" font-style="italic">Nuit Éternelle</text>
+                <rect x="19" y="48" width="6" height="140" rx="3" fill="white" opacity="0.05"/>
+              </svg>
+            </div>
+            <div class="product-hover-overlay">
+              <button class="btn-quick">Quick View</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Limited Edition</span>
+            <h3>Nuit Éternelle</h3>
+            <p class="product-notes">Black Iris · Vetiver · Musk · Cedar</p>
+            <div class="product-footer">
+              <span class="product-price">$520</span>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card reveal delay-2">
+          <div class="product-img">
+            <div class="product-bottle rose">
+              <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="b3" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#4a1020;stop-opacity:0.9"/>
+                    <stop offset="50%" style="stop-color:#8B2040;stop-opacity:0.7"/>
+                    <stop offset="100%" style="stop-color:#2d0810;stop-opacity:0.95"/>
+                  </linearGradient>
+                </defs>
+                <rect x="48" y="5" width="24" height="20" rx="5" fill="#c9a84c"/>
+                <rect x="38" y="25" width="44" height="15" rx="4" fill="#c9a84c"/>
+                <rect x="22" y="40" width="76" height="155" rx="15" fill="url(#b3)" stroke="#c9a84c" stroke-width="1"/>
+                <rect x="30" y="75" width="60" height="78" rx="4" fill="none" stroke="#c9a84c" stroke-width="0.6" opacity="0.8"/>
+                <text x="60" y="112" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="7" font-style="italic">Rose de Minuit</text>
+                <rect x="26" y="48" width="5" height="140" rx="3" fill="white" opacity="0.04"/>
+              </svg>
+            </div>
+            <div class="product-hover-overlay">
+              <button class="btn-quick">Quick View</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">New Arrival</span>
+            <h3>Rose de Minuit</h3>
+            <p class="product-notes">Midnight Rose · Jasmine · Bergamot</p>
+            <div class="product-footer">
+              <span class="product-price">$295</span>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card reveal delay-3">
+          <div class="product-img">
+            <div class="product-bottle forest">
+              <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="b4" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#0a2010;stop-opacity:0.9"/>
+                    <stop offset="50%" style="stop-color:#1a4020;stop-opacity:0.7"/>
+                    <stop offset="100%" style="stop-color:#051008;stop-opacity:0.95"/>
+                  </linearGradient>
+                </defs>
+                <rect x="46" y="5" width="28" height="20" rx="5" fill="#c9a84c"/>
+                <rect x="36" y="25" width="48" height="15" rx="4" fill="#c9a84c"/>
+                <rect x="20" y="40" width="80" height="155" rx="15" fill="url(#b4)" stroke="#c9a84c" stroke-width="1"/>
+                <rect x="28" y="74" width="64" height="80" rx="4" fill="none" stroke="#c9a84c" stroke-width="0.6" opacity="0.8"/>
+                <text x="60" y="112" text-anchor="middle" fill="#c9a84c" font-family="Georgia" font-size="7" font-style="italic">Forêt Sacrée</text>
+                <rect x="24" y="48" width="5" height="140" rx="3" fill="white" opacity="0.04"/>
+              </svg>
+            </div>
+            <div class="product-hover-overlay">
+              <button class="btn-quick">Quick View</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-tag">Exclusive</span>
+            <h3>Forêt Sacrée</h3>
+            <p class="product-notes">Pine · Oakmoss · Leather · Smoke</p>
+            <div class="product-footer">
+              <span class="product-price">$445</span>
+              <button class="btn-add">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Voices</p>
+        <h2 class="section-title">Words of <em>Devotion</em></h2>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testiTrack">
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Nuit Éternelle stopped a stranger on the street. She simply said — what are you wearing? That's all AURUM needs to say."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">S</div>
+              <div><strong>Sophia Laurent</strong><span>Paris, France</span></div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Oud Royale is the first fragrance I've worn every single day for two years. It feels like a second skin — only better."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">J</div>
+              <div><strong>James Whitmore</strong><span>London, UK</span></div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"The packaging alone made me feel I was holding something sacred. The fragrance confirmed it. AURUM is beyond perfume."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div><strong>Amara Diallo</strong><span>Dubai, UAE</span></div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Rose de Minuit is the most romantic thing I've ever experienced. I gifted it to my wife and she hasn't taken it off since."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">M</div>
+              <div><strong>Marco Bellini</strong><span>Milan, Italy</span></div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev">←</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2 class="section-title">A Private <em>Consultation</em></h2>
+          <p class="contact-body">Our fragrance advisors are available to guide you toward your perfect scent. Every client deserves a personal journey.</p>
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <span class="detail-icon">✦</span>
+              <div>
+                <strong>Boutique</strong>
+                <p>12 Rue du Faubourg, Paris</p>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">✦</span>
+              <div>
+                <strong>Email</strong>
+                <p>contact@aurum-parfum.com</p>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">✦</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon – Sat · 10am – 7pm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal delay-1">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <input type="text" id="cName"  required />
+              <label for="cName">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="cEmail"  required />
+              <label for="cEmail">Email Address</label>
+            </div>
+            <div class="form-group">
+              <select id="cInterest">
+                <option value="">Select Interest</option>
+                <option>Oud Royale</option>
+                <option>Nuit Éternelle</option>
+                <option>Rose de Minuit</option>
+                <option>Forêt Sacrée</option>
+                <option>Bespoke Fragrance</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea  id="cMessage" rows="4" ></textarea>
+              <label for="cMessage">Your message</label>
+            </div>
+            <button type="submit" class="btn-primary full-width">Send Message</button>
+            <div class="form-msg" id="contactMsg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">AURUM</div>
+          <p>The art of olfactory mastery, since 1923.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">Maison</a></li>
+            <li><a href="#products">Collection</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Returns</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>The Inner Circle</h4>
+          <p>Receive exclusive access to new collections.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button style="border-radius: 12px;" class="btn-gold-sm">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 AURUM Parfumerie. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link">IG</a>
+          <a href="#" class="social-link">FB</a>
+          <a href="#" class="social-link">TW</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
